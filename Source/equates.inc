@@ -6,23 +6,23 @@ S_FONT	.EQU        S_BIOS-0700h	; Шрифты -- в памяти Вектора
 S_BDOS	.EQU        0E200h	; БДОС -- в памяти Вектора (0E200h-...) +368h байт на дисковые буферы
 S_MDOS	.EQU        0BE51h	; МикроДОС с программой предварительной настройки -- на КД (банк 0 как ОЗУ A000-DFFFh)
 ;
-LenBIOS .EQU        3097	; _F6 -- размер со шрифтом (упакованный)
+LenBIOS .EQU        3096	; _F6 -- размер со шрифтом (упакованный)
 ;
 #ifdef NoFDD			; размер (упакованный)
   #ifdef NoHDD			; (без НГМД и НЖМД)
-LenBDOS	.EQU        1364	; _E2
-LenMDOS	.EQU        7104	; _BE
+LenBDOS	.EQU        1363	; _E2
+LenMDOS	.EQU        7103	; _BE
   #else				; (без НГМД)
-LenBDOS	.EQU        1759	; _E2
-LenMDOS	.EQU        7110	; _BE
+LenBDOS	.EQU        1758	; _E2
+LenMDOS	.EQU        7109	; _BE
   #endif
 #else
   #ifdef NoHDD			; (без НЖМД)
-LenBDOS	.EQU        1801	; _E2
-LenMDOS	.EQU        7127	; _BE
+LenBDOS	.EQU        1800	; _E2
+LenMDOS	.EQU        7126	; _BE
   #else				; (есть всё)
-LenBDOS	.EQU        2190	; _E2
-LenMDOS	.EQU        7131	; _BE
+LenBDOS	.EQU        2189	; _E2
+LenMDOS	.EQU        7130	; _BE
   #endif
 #endif
 ;
