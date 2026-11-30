@@ -7,7 +7,7 @@
 ;
 
 ;option -s
-;#define SHORT_LEN
+#define SHORT_LEN
 ;option -w
 ;#define SHORT_WIN
 
