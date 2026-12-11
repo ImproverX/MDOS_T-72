@@ -350,9 +350,9 @@ LsBF42:	.db "D  *  "
 	.db 00Dh, 00Ah	; перевод строки
 	.db 000h
 ;
-L_BED8: .db "K MicroDOS  Vers. 3.1m043"
+L_BED8: .db "K MicroDOS  Vers. 3.1m044"
 	.db 00Dh, 00Ah
-	.db "   27.11.26$"
+	.db "   11.12.26$"
 ;
 	.ORG    0C000h
 L_C000: JMP     L_C430	; Холодный старт.
