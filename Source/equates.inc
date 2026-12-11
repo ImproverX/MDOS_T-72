@@ -1,27 +1,27 @@
 ;	#DEFINE NoFDD	; раскоментировать для компилирования без драйвера НГМД
 ;	#DEFINE NoHDD	; раскоментировать для компилирования без драйвера НЖМД
 ;
-S_BIOS	.EQU        0F65Ch	; БСВВ   -- в памяти Вектора (0F65Ch-0FFxxh)
-S_FONT	.EQU        S_BIOS-0700h	; Шрифты -- в памяти Вектора (0EF5Ch-0F65Bh)
+S_BIOS	.EQU        0F65Eh	; БСВВ   -- в памяти Вектора (0F65Eh-0FFxxh)
+S_FONT	.EQU        S_BIOS-0700h	; Шрифты -- в памяти Вектора (0EF5Eh-0F65Dh)
 S_BDOS	.EQU        0E200h	; БДОС -- в памяти Вектора (0E200h-...) +368h байт на дисковые буферы
 S_MDOS	.EQU        0BE51h	; МикроДОС с программой предварительной настройки -- на КД (банк 0 как ОЗУ A000-DFFFh)
 ;
-LenBIOS .EQU        3096	; _F6 -- размер со шрифтом (упакованный)
+LenBIOS .EQU        3095	; _F6 -- размер со шрифтом (упакованный)
 ;
 #ifdef NoFDD			; размер (упакованный)
   #ifdef NoHDD			; (без НГМД и НЖМД)
-LenBDOS	.EQU        1363	; _E2
+LenBDOS	.EQU        1355	; _E2
 LenMDOS	.EQU        7103	; _BE
   #else				; (без НГМД)
-LenBDOS	.EQU        1758	; _E2
+LenBDOS	.EQU        1761	; _E2
 LenMDOS	.EQU        7109	; _BE
   #endif
 #else
   #ifdef NoHDD			; (без НЖМД)
-LenBDOS	.EQU        1800	; _E2
+LenBDOS	.EQU        1792	; _E2
 LenMDOS	.EQU        7126	; _BE
   #else				; (есть всё)
-LenBDOS	.EQU        2189	; _E2
+LenBDOS	.EQU        2192	; _E2
 LenMDOS	.EQU        7130	; _BE
   #endif
 #endif
