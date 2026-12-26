@@ -107,8 +107,8 @@
 	#DEFINE M_E176 0E176h	; SP
 	#DEFINE M_E1BC 0E1BCh	; SP, +DB
 	#DEFINE M_E1BD 0E1BDh	; dw
-	#DEFINE M_E1С9 0E1C9h	; SP
-	#DEFINE M_E1D3 0E1D3h	; SP
+	#DEFINE M_E1С9 0E1E0h	; SP
+	#DEFINE M_E1D3 0E1F0h	; SP
 ;
 L_BE00: LXI  H, 00000h	; очистка памяти L_DE67..0E1FFh
 	LXI  SP,B_E200
@@ -350,9 +350,9 @@ LsBF42:	.db "D  *  "
 	.db 00Dh, 00Ah	; перевод строки
 	.db 000h
 ;
-L_BED8: .db "K MicroDOS  Vers. 3.1m044"
+L_BED8: .db "K MicroDOS  Vers. 3.1m045"
 	.db 00Dh, 00Ah
-	.db "   11.12.26$"
+	.db "   26.12.26$"
 ;
 	.ORG    0C000h
 L_C000: JMP     L_C430	; Холодный старт.
